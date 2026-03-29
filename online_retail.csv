@@ -1,0 +1,101 @@
+InvoiceNo,StockCode,Description,Quantity,InvoiceDate,CustomerID,Country
+10001,85123A,White Hanging Heart T-Light Holder,2,12/01/2025 08:26,17850,United Kingdom
+10002,71053,White Metal Lantern,1,12/01/2025 08:27,13047,United Kingdom
+10003,84406B,Cream Cupid Hearts Coat Hanger,1,12/01/2025 08:28,12583,France
+10004,84029G,Knitted Union Flag Hot Water Bottle,2,12/01/2025 08:29,13748,Germany
+10005,84029E,Red Woolly Hottie White Heart,1,12/01/2025 08:30,15100,United Kingdom
+10006,22752,Set 7 Babushka Nesting Boxes,1,12/01/2025 08:31,14688,Spain
+10007,21730,Glass Star Frosted T-Light Holder,3,12/01/2025 08:32,17850,United Kingdom
+10008,22633,Hand Warmer Union Jack,2,12/01/2025 08:33,13047,United Kingdom
+10009,22632,Hand Warmer Red Polka Dot,2,12/01/2025 08:34,12583,France
+10010,84879,Assorted Colour Bird Ornament,4,12/01/2025 08:35,13748,Germany
+10011,22745,Poppy's Playhouse Bedroom,1,12/01/2025 08:36,15100,United Kingdom
+10012,22112,Chocolate Hot Water Bottle,2,12/01/2025 08:37,14688,Spain
+10013,21975,Pack of 72 Retro Spot Cake Cases,6,12/01/2025 08:38,17850,United Kingdom
+10014,20725,Lunch Bag Red Retrospot,3,12/01/2025 08:39,13047,United Kingdom
+10015,20726,Lunch Bag Black Skull,2,12/01/2025 08:40,12583,France
+10016,22383,Lunch Bag Suki Design,2,12/01/2025 08:41,13748,Germany
+10017,22384,Lunch Bag Pink Polkadot,2,12/01/2025 08:42,15100,United Kingdom
+10018,23203,Jumbo Bag Red Retrospot,1,12/01/2025 08:43,14688,Spain
+10019,23209,Jumbo Bag Pink Polkadot,1,12/01/2025 08:44,17850,United Kingdom
+10020,85099B,Jumbo Bag Red Retrospot,2,12/01/2025 08:45,13047,United Kingdom
+10021,85099C,Jumbo Bag Pink Vintage Paisley,1,12/01/2025 08:46,12583,France
+10022,22382,Lunch Bag Apple Design,2,12/01/2025 08:47,13748,Germany
+10023,20727,Lunch Bag Spaceboy Design,2,12/01/2025 08:48,15100,United Kingdom
+10024,21212,Pack of 6 Skull Paper Plates,3,12/01/2025 08:49,14688,Spain
+10025,21213,Pack of 6 Skull Paper Cups,3,12/01/2025 08:50,17850,United Kingdom
+10026,22630,Hand Warmer Bird Design,2,12/01/2025 08:51,13047,United Kingdom
+10027,22631,Hand Warmer Scotty Dog Design,2,12/01/2025 08:52,12583,France
+10028,21977,Pack of 60 Pink Paisley Cake Cases,5,12/01/2025 08:53,13748,Germany
+10029,21976,Pack of 60 Blue Paisley Cake Cases,5,12/01/2025 08:54,15100,United Kingdom
+10030,23201,Jumbo Bag Alphabet,1,12/01/2025 08:55,14688,Spain
+10031,23202,Jumbo Bag Woodland Animals,1,12/01/2025 08:56,17850,United Kingdom
+10032,85099F,Jumbo Bag Stripes,2,12/01/2025 08:57,13047,United Kingdom
+10033,85099D,Jumbo Bag Vintage Leaf,2,12/01/2025 08:58,12583,France
+10034,21731,Red T-Light Holder,3,12/01/2025 08:59,13748,Germany
+10035,21732,Blue T-Light Holder,3,12/01/2025 09:00,15100,United Kingdom
+10036,22385,Lunch Bag Cars Design,2,12/01/2025 09:01,14688,Spain
+10037,22386,Lunch Bag Owl Design,2,12/01/2025 09:02,17850,United Kingdom
+10038,20728,Lunch Bag Dinosaur Design,2,12/01/2025 09:03,13047,United Kingdom
+10039,20729,Lunch Bag Cat Design,2,12/01/2025 09:04,12583,France
+10040,21974,Pack of 72 Blue Spot Cake Cases,6,12/01/2025 09:05,13748,Germany
+10041,21973,Pack of 72 Green Spot Cake Cases,6,12/01/2025 09:06,15100,United Kingdom
+10042,23204,Jumbo Bag Floral,1,12/01/2025 09:07,14688,Spain
+10043,23205,Jumbo Bag Spots,1,12/01/2025 09:08,17850,United Kingdom
+10044,22634,Hand Warmer Penguin Design,2,12/01/2025 09:09,13047,United Kingdom
+10045,22635,Hand Warmer Elephant Design,2,12/01/2025 09:10,12583,France
+10046,85123B,Heart T-Light Holder Small,2,12/01/2025 09:11,13748,Germany
+10047,85123C,Heart T-Light Holder Medium,2,12/01/2025 09:12,15100,United Kingdom
+10048,21733,Green T-Light Holder,3,12/01/2025 09:13,14688,Spain
+10049,21734,Yellow T-Light Holder,3,12/01/2025 09:14,17850,United Kingdom
+10050,22387,Lunch Bag Flower Design,2,12/01/2025 09:15,13047,United Kingdom
+10051,22388,Lunch Bag Stripe Design,2,12/01/2025 09:16,12583,France
+10052,20730,Lunch Bag Star Design,2,12/01/2025 09:17,13748,Germany
+10053,20731,Lunch Bag Heart Design,2,12/01/2025 09:18,15100,United Kingdom
+10054,23206,Jumbo Bag Animals,1,12/01/2025 09:19,14688,Spain
+10055,23207,Jumbo Bag Nature,1,12/01/2025 09:20,17850,United Kingdom
+10056,85099G,Jumbo Bag Retro Design,2,12/01/2025 09:21,13047,United Kingdom
+10057,85099H,Jumbo Bag Classic Design,2,12/01/2025 09:22,12583,France
+10058,21978,Pack of 60 Yellow Cake Cases,5,12/01/2025 09:23,13748,Germany
+10059,21979,Pack of 60 Orange Cake Cases,5,12/01/2025 09:24,15100,United Kingdom
+10060,22636,Hand Warmer Snowman Design,2,12/01/2025 09:25,14688,Spain
+10061,22637,Hand Warmer Christmas Design,2,12/01/2025 09:26,17850,United Kingdom
+10062,22389,Lunch Bag Rainbow Design,2,12/01/2025 09:27,13047,United Kingdom
+10063,22390,Lunch Bag Unicorn Design,2,12/01/2025 09:28,12583,France
+10064,20732,Lunch Bag Galaxy Design,2,12/01/2025 09:29,13748,Germany
+10065,20733,Lunch Bag Ocean Design,2,12/01/2025 09:30,15100,United Kingdom
+10066,23208,Jumbo Bag Fruits,1,12/01/2025 09:31,14688,Spain
+10067,23210,Jumbo Bag Vegetables,1,12/01/2025 09:32,17850,United Kingdom
+10068,85099I,Jumbo Bag Travel,2,12/01/2025 09:33,13047,United Kingdom
+10069,85099J,Jumbo Bag Adventure,2,12/01/2025 09:34,12583,France
+10070,21980,Pack of 60 Purple Cake Cases,5,12/01/2025 09:35,13748,Germany
+10071,21981,Pack of 60 Brown Cake Cases,5,12/01/2025 09:36,15100,United Kingdom
+10072,22638,Hand Warmer Winter Design,2,12/01/2025 09:37,14688,Spain
+10073,22639,Hand Warmer Summer Design,2,12/01/2025 09:38,17850,United Kingdom
+10074,22391,Lunch Bag Sports Design,2,12/01/2025 09:39,13047,United Kingdom
+10075,22392,Lunch Bag Music Design,2,12/01/2025 09:40,12583,France
+10076,20734,Lunch Bag Movie Design,2,12/01/2025 09:41,13748,Germany
+10077,20735,Lunch Bag Art Design,2,12/01/2025 09:42,15100,United Kingdom
+10078,23211,Jumbo Bag City,1,12/01/2025 09:43,14688,Spain
+10079,23212,Jumbo Bag Village,1,12/01/2025 09:44,17850,United Kingdom
+10080,85099K,Jumbo Bag Modern,2,12/01/2025 09:45,13047,United Kingdom
+10081,85099L,Jumbo Bag Classic Style,2,12/01/2025 09:46,12583,France
+10082,21982,Pack of 60 Silver Cake Cases,5,12/01/2025 09:47,13748,Germany
+10083,21983,Pack of 60 Gold Cake Cases,5,12/01/2025 09:48,15100,United Kingdom
+10084,22640,Hand Warmer Autumn Design,2,12/01/2025 09:49,14688,Spain
+10085,22641,Hand Warmer Spring Design,2,12/01/2025 09:50,17850,United Kingdom
+10086,22393,Lunch Bag Vintage Design,2,12/01/2025 09:51,13047,United Kingdom
+10087,22394,Lunch Bag Classic Pattern,2,12/01/2025 09:52,12583,France
+10088,20736,Lunch Bag Modern Pattern,2,12/01/2025 09:53,13748,Germany
+10089,20737,Lunch Bag Animal Print,2,12/01/2025 09:54,15100,United Kingdom
+10090,23213,Jumbo Bag Ocean Theme,1,12/01/2025 09:55,14688,Spain
+10091,23214,Jumbo Bag Space Theme,1,12/01/2025 09:56,17850,United Kingdom
+10092,85099M,Jumbo Bag Luxury,2,12/01/2025 09:57,13047,United Kingdom
+10093,85099N,Jumbo Bag Budget,2,12/01/2025 09:58,12583,France
+10094,21984,Pack of 60 Black Cake Cases,5,12/01/2025 09:59,13748,Germany
+10095,21985,Pack of 60 White Cake Cases,5,12/01/2025 10:00,15100,United Kingdom
+10096,22642,Hand Warmer Floral Design,2,12/01/2025 10:01,14688,Spain
+10097,22643,Hand Warmer Abstract Design,2,12/01/2025 10:02,17850,United Kingdom
+10098,22395,Lunch Bag Abstract Pattern,2,12/01/2025 10:03,13047,United Kingdom
+10099,22396,Lunch Bag Minimal Design,2,12/01/2025 10:04,12583,France
+10100,20738,Lunch Bag Premium Design,2,12/01/2025 10:05,13748,Germany
